@@ -1,0 +1,34 @@
+# RepuChain
+
+RepuChain is a decentralized reputation platform built on **Sui blockchain**.  
+It allows users, brands, and influencers to **earn and validate reputation** through real, verifiable interactions such as collaborations, deliveries, campaigns, and reviews.  
+
+## 🚀 Features
+- Connect with **Sui Wallet** to perform transactions on-chain.
+- Marketplace where users can test functionality.
+- Decentralized reputation scoring validated by the community.
+- Simple Next.js frontend for fast prototyping.
+
+## 🛠️ Tech Stack
+- [Next.js](https://nextjs.org/) (React + TypeScript)
+- [Tailwind CSS](https://tailwindcss.com/) (UI styling)
+- [Sui Wallet Kit](https://github.com/MystenLabs/sui/tree/main/sdk/wallet-kit) (wallet integration)
+- [Ngrok](https://ngrok.com/) (for exposing localhost to the internet)
+
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/repuchain.git
+cd repuchain
+
+Install dependencies:
+
+npm install
+
+
+Run locally:
+
+npm run dev
+https://ed7449be0269.ngrok-free.app/
